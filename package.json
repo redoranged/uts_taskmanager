@@ -1,0 +1,20 @@
+{
+  "name": "uts-taskmanager",
+  "version": "1.0.0",
+  "description": "Backend Task Manager - UTS Pemrograman Web 2 by Daniel Dwi Fortuna 23552011007",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "pg": "^8.11.5",
+    "swagger-jsdoc": "^6.2.8",
+    "swagger-ui-express": "^5.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}

@@ -1,0 +1,87 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Logs
+logs
+*.log
+
+# Dependency directories
+.pnp/
+.pnp.js
+
+# Build output
+dist/
+build/
+out/
+coverage/
+.nyc_output/
+.cache/
+tmp/
+temp/
+
+# Environment files
+.env
+.env.*
+.env.local
+.env.test
+
+# Docker
+.env.docker
+docker-compose.override.yml
+
+# Database files
+*.sqlite
+*.sqlite3
+*.db
+*.db-shm
+*.db-wal
+
+# Debug
+debug.log
+npm-debug.log*
+
+# Editor directories and files
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# IDE / Editor caches
+.vscode/*
+!/.vscode/extensions.json
+
+# Optional npm cache folder
+.npm/
+
+# Parcel, Next, Gatsby, etc.
+.parcel-cache/
+.next/
+#.cache/
+public/build/
+
+# Testing
+coverage/
+.jest/
+
+# Misc
+*.tgz
+*.log
+releases/
